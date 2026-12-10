@@ -1,5 +1,5 @@
 // Assistant Maintenance — mise à jour complète du cache
-const CACHE='assistant-maintenance-2026-11-25-v5';
+const CACHE='assistant-maintenance-2026-12-10-tabs-v6';
 const APP_FILES=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(APP_FILES)).then(()=>self.skipWaiting()));

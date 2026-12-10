@@ -1,16 +1,20 @@
-ASSISTANT MAINTENANCE — DOSSIER COMPLET POUR GITHUB PAGES
+ASSISTANT MAINTENANCE — VERSION ONGLETS (10 décembre 2026)
 
-Fichiers : index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png et .nojekyll.
+Contenu complet : index.html, manifest.webmanifest, sw.js, icônes et .nojekyll.
+
+NOUVEAUTÉS
+- 4 onglets avec navigation tactile droite/gauche.
+- Photo : bouton « Prendre une photo » en plus du sélecteur.
+- Intervention du jour : ajout direct d’une pièce, correction directe de la durée et des quantités.
+- Titres d’interventions renforcés.
+- Clic sur vignette pour agrandir les photos.
+- Brouillons de texte conservés par journée quand on change de date ; photos en cours conservées tant que la page reste ouverte.
+- Historique : dupliquer des interventions vers la date actuellement sélectionnée (sans dupliquer les photos).
 
 INSTALLATION SUR GITHUB PAGES
-1. Décompresser le ZIP.
-2. Dans le dépôt GitHub (branche main), déposer LES FICHIERS contenus dans le dossier, à la racine du dépôt (pas le dossier englobant et pas le ZIP).
-3. Dans Settings > Pages > Build and deployment : Source = Deploy from a branch ; Branch = main ; Dossier = /(root) ; Save.
-4. Ouvrir l'adresse https://<utilisateur>.github.io/<depot>/ dans Chrome Android.
-5. Menu Chrome ⋮ > Installer l'application (ou Ajouter à l'écran d'accueil).
+Décompresser l’archive et placer son CONTENU (pas le dossier parent) à la racine du dépôt.
+Branch main, /(root). Ne pas changer l'adresse d'hébergement.
+Garder une sauvegarde de ses données ; les données sont locales au navigateur et à l'origine web.
+NE PAS effacer les données du navigateur et ne pas désinstaller l'ancienne app avant vérification.
 
-MISE À JOUR : remplacer les fichiers en conservant exactement la même adresse du site.
-SAUVEGARDE : les interventions et photos sont stockées localement sur le téléphone, dans le navigateur, et ne sont PAS dans le ZIP ni sur GitHub. Ne videz pas le stockage du navigateur ; ne désinstallez pas l'ancienne installation avant d'avoir vérifié les données. Une ouverture depuis file:// et depuis https:// n'utilise pas le même stockage : l'historique ne se transfère pas automatiquement.
-PRIVACITÉ : les fichiers de l'application publiés sur GitHub Pages peuvent être publics. Ne publiez jamais de rapports, de photos d'interventions ou de données confidentielles dans le dépôt.
-FONCTIONNALITÉS : interventions avec durée en minutes, compteur journalier, pièces sorties CA / désignation / quantité et modification, photos, historique et suppression, mail prérempli, rapport à copier.
-NON INCLUS : lecture automatique des étiquettes par photo (fonctionnalité envisagée, non intégrée).
+Note : l'option scanner CA/désignation par photo n'est pas encore implémentée.
